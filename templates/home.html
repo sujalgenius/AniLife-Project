@@ -1,0 +1,115 @@
+{% load static %}
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AniLife | Track. Discover. Enjoy.</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="/" class="logo">✦ AniLife</a>
+
+        <nav>
+            <a href="/" class="active">Home</a>
+            <a href="#catalogue">Catalogue</a>
+            <a href="#discover">Discover</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#" class="login-button">Log in</a>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR PERSONAL MEDIA COMPANION</p>
+
+                <h1>
+                    Your stories.<br>
+                    <span>Your world.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Keep track of what you love, discover your next
+                    favourite story, and build your own media collection.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#catalogue" class="primary-button">
+                        Explore catalogue →
+                    </a>
+
+                    <a href="#about" class="secondary-button">
+                        Learn more
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="catalogue">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">START EXPLORING</p>
+                    <h2>Discover your next obsession.</h2>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Build your library</h3>
+                    <p>
+                        Organise your favourite manhwa and keep track
+                        of everything you're reading.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Find something new</h3>
+                    <p>
+                        Explore different genres, stories and
+                        recommendations.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Make it yours</h3>
+                    <p>
+                        Create a profile that reflects your
+                        personality and interests.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="closing-section" id="about">
+            <h2>Every story deserves a place.</h2>
+            <p>
+                Welcome to AniLife. A space to organise, discover
+                and enjoy the stories you love.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>✦ AniLife — Track. Discover. Enjoy.</p>
+        <p>Made with care.</p>
+    </footer>
+
+</body>
+</html>
