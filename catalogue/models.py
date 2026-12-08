@@ -35,8 +35,8 @@ class Manhwa(models.Model):
 
     cover_url = models.URLField(blank=True)
 
-    created_at = models.DataTimeField(auto_now_add=True)
-    updated_at = models.DataTimeField(auto_now=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
 
     class Meta:
         ordering = ["title"]
