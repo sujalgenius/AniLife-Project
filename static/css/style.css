@@ -1,6 +1,5 @@
 
 /* General page styling */
-
 * {
     margin: 0;
     padding: 0;
@@ -15,7 +14,6 @@ body {
 }
 
 /* Navigation */
-
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -56,7 +54,6 @@ body {
 }
 
 /* Hero section */
-
 .hero {
     min-height: 440px;
     display: flex;
@@ -173,7 +170,6 @@ body {
 }
 
 /* Closing section */
-
 .closing-section {
     text-align: center;
     padding: 70px 20px;
@@ -186,7 +182,6 @@ body {
 }
 
 /* Footer */
-
 footer {
     display: flex;
     justify-content: space-between;
@@ -196,7 +191,6 @@ footer {
 }
 
 /* Responsive layout */
-
 @media (max-width: 750px) {
     .navbar {
         flex-wrap: wrap;
@@ -222,4 +216,103 @@ footer {
         flex-direction: column;
         gap: 8px;
     }
+}
+
+
+/* Catalogue page */
+.catalogue-page {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 30px;
+}
+
+.catalogue-page h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.catalogue-page > p {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+.manhwa-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.manhwa-card {
+    background: #211d31;
+    border: 1px solid #39334d;
+    border-radius: 14px;
+    padding: 24px;
+    transition: transform 0.2s ease;
+}
+
+.manhwa-card:hover {
+    transform: translateY(-4px);
+}
+
+.manhwa-card h2 {
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.manhwa-card p {
+    color: #bbb;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+/* Catalogue navigation */
+header {
+    padding: 20px 44px;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+header nav div {
+    display: flex;
+    gap: 24px;
+}
+
+header nav a {
+    color: #d8ccff;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+header nav a:hover {
+    color: #ffffff;
+}
+
+/* Manhwa cover artwork */
+.manhwa-cover {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.manhwa-cover-placeholder {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    background: #302a43;
+    border-radius: 10px;
+    margin-bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #aaa;
+    font-size: 0.9rem;
 }

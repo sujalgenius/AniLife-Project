@@ -1,0 +1,83 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AniLife | Catalogue</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="/" class="logo">✦ AniLife</a>
+
+            <div>
+                <a href="/">Home</a>
+                <a href="/catalogue/">Catalogue</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="catalogue-page">
+
+        <h1>Manhwa Catalogue</h1>
+
+        <p>Explore your next favourite story.</p>
+
+        <div class="manhwa-grid">
+
+            {% for manhwa in manhwa_list %}
+
+                <article class="manhwa-card">
+
+                    {% if manhwa.cover_url %}
+                        <img
+                            src=""{{ manhwa.cover_url }}"
+                            alt=""{{ manhwa.title }} cover"
+                            class="manhwa-cover"
+                        >
+                    {% else %}
+                        <div class="manhwa-cover-placeholder">
+                            Cover coming soon
+                        </div>
+                    {% endif %}
+
+                    <h2>{{ manhwa.title }}</h2>
+
+                    <p>Author: {{ manhwa.author }}</p>
+
+                    <p>Artist: {{ manhwa.artist }}</p>
+
+                    <p>Status: {{ manhwa.get_publication_status_display }}</p>
+
+                    <p>Release year: {{ manhwa.release_year }}</p>
+
+                    <p>Genres:
+                        {% for genre in manhwa.genres.all %}
+                            {{ genre.name }}{% if not forloop.last %}, {% endif %}
+                        {% empty %}
+                            No genres added
+                        {% endfor %}
+                    </p>
+
+                </article>
+
+            {% empty %}
+
+                <p>No manhwa have been added yet.</p>
+
+            {% endfor %}
+
+        </div>
+
+    </main>
+
+</body>
+</html>
