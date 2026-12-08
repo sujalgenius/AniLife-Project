@@ -294,8 +294,8 @@ header nav a:hover {
 
 /* Manhwa cover artwork */
 .manhwa-cover {
-    width: 100%;
-    aspect-ratio: 2 / 3;
+    width: 180px;
+    height: 270px;
     object-fit: cover;
     border-radius: 10px;
     margin-bottom: 20px;

@@ -38,11 +38,16 @@
                 <article class="manhwa-card">
 
                     {% if manhwa.cover_url %}
+                    <a href="{{ manhwa.cover_url }}" target="_blank">
+                        Open Solo Leveling cover
+                    </a>
+
                         <img
-                            src=""{{ manhwa.cover_url }}"
-                            alt=""{{ manhwa.title }} cover"
+                            src="{% static 'images/solo-leveling-cover.avif' %}"
+                            alt="{{ manhwa.title }} cover"
                             class="manhwa-cover"
                         >
+                        <p>Debug URL: {{ manhwa.cover_url }}</p>
                     {% else %}
                         <div class="manhwa-cover-placeholder">
                             Cover coming soon
